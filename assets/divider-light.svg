@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="presentation">
+  <rect width="1000" height="24" fill="#ffffff"/>
+  <line x1="7" y1="12.0" x2="474" y2="12.0" stroke="#dedede" stroke-width="1"/>
+  <line x1="526" y1="12.0" x2="993" y2="12.0" stroke="#dedede" stroke-width="1"/>
+  <line x1="436" y1="12.0" x2="474" y2="12.0" stroke="#a81d1d" stroke-width="1" opacity="0.72"/>
+  <line x1="526" y1="12.0" x2="564" y2="12.0" stroke="#a81d1d" stroke-width="1" opacity="0.72"/>
+  <line x1="7" y1="8.0" x2="7" y2="16.0" stroke="#82828a" stroke-width="0.95"/>
+  <line x1="993" y1="8.0" x2="993" y2="16.0" stroke="#82828a" stroke-width="0.95"/>
+  <line x1="454" y1="9.5" x2="454" y2="14.5" stroke="#c4c4ca" stroke-width="0.8"/>
+  <line x1="546" y1="9.5" x2="546" y2="14.5" stroke="#c4c4ca" stroke-width="0.8"/>
+  <polygon points="500,6.2 505.8,12.0 500,17.8 494.2,12.0" fill="none" stroke="#1f1f23" stroke-width="1.05"/>
+  <circle cx="500" cy="12.0" r="1.8" fill="#cc2222"/>
+  <circle cx="484" cy="12.0" r="1.2" fill="#a81d1d"/>
+  <circle cx="516" cy="12.0" r="1.2" fill="#a81d1d"/>
+</svg>
